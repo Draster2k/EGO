@@ -1,0 +1,18 @@
+# Python environment and cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# Research / Temp Files
+Results/
+*.csv
+*.png
+Test.py
+Analyze_data.py
+Visualize_Paper.py
+QuickCheck.py
+
+# Packaging files
+dist/
+build/
+*.egg-info/
